@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us | Pokopedia</title>
+    <!--Bootstrap CDN CSS Links-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">   
+    <!--Bootstrap Icon CDN Links-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- AOS CSS Link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">    
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+        /* For purpose */
+        .purpose {
+            width: 50px;
+            height: 50px;
+            background-color: #4e71ac;
+            border-radius: 10px;
+        }
+        .bi {
+            color: white;
+            font-size: 30px;
+        }
+        /* For Aim */
+        .aim {
+            width: 50px;
+            height: 50px;
+            background-color: #2a4f8e;
+            border-radius: 10px;
+        }
+        /* Foe Goal */
+        .goal {
+            width: 50px;
+            height: 50px;
+            background-color: #0f2c60;
+            border-radius: 10px;
+        }
+        /* Image */
+        .img {
+            width: 570px;
+            height: 400px;
+            border-top-left-radius: 40px;
+            border-top-right-radius: 40px;
+        }
+        /* Card */
+        .card-body {
+            width: 570px;
+            height: 130px;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            background-color: #4d75b9;
+            color: white;
+            text-align: center;
+        }
+        .card-title {
+            font-size: 20px;
+        }
+        /* carousel customizing */
+        .carousel-control-next,.carousel-control-prev {
+            filter: invert(1);   
+            width: 40%;
+        }
+        .carousel-indicators {
+            bottom: -0px;
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: black;
+        }
+        .carousel-indicators .active {
+            background-color: black;
+            opacity: 1;
+        }
+        .carousel-indicators {
+            bottom: -50px;
+        }
+        /* navbar */
+        .dropdown-toggle {
+            color: black;
+        }
+        .dropdown-item {
+                height: 38.4px;
+                line-height: 30.4px; 
+                vertical-align: middle;
+                border-radius:19px;
+        }
+        .dropdown-item:hover {
+                background-color: #4d75b9;
+                color:white;
+        }
+        .dropdown-item:focus {
+                background-color:#4d75b9;       
+        }
+        .envelope {
+            color:white;
+        }
+        .lock {
+            color:white;
+        }
+        .modal-header {
+            position: relative;
+        }
+        .modal-header::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 30px; 
+            right: 33px;
+            height: 1px;
+            background-color: white;
+        }
+        .bars {
+            color:black;
+            font-size: 25px;
+        }
+        .user {
+            color:white;
+        }
+        .caret-down {
+            color:black;
+            font-size: 25px;
+            position: relative;
+            top: 1px; 
+            left:3px;
+            margin-right:360px;
+        }
+        .navbar .nav-link {
+            text-align: center;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            border-radius: 20px;
+            font-size: 23px;
+            color: rgb(255, 255, 255);
+        }
+        .navbar .nav-link:hover {
+            color: #0b11ad;
+        }
+        .navbar .nav-link::after {
+            color: #ffffff;
+        }
+        .navbar .nav-link:active {
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <!-- nav bar starts -->
+        <nav class="navbar navbar-expand-lg" style="background-color: #5780c6; position: ;">
+            <!-- navbar brand -->
+            <a href="" class="navbar-brand ms-4 d-none d-sm-none d-md-block"><img src="image/poke_ball.png" alt="logo" width="60px" height="60px"></a>
+            <!-- toggler button -->
+            <button type="button" class="navbar-toggler me-3" data-bs-toggle="offcanvas" data-bs-target="#offcanvas_nav" style="border-color:black; width:56px; height:56px; border-radius:50%; border-width:5px; "><i class="fa fa-bars bars"></i></button>
+
+            <div class="offcanvas offcanvas-end" id="offcanvas_nav" style="background-color: #4c6aa1;">
+                <div class="offcanvas-header">
+                    <a href="" class="navbar-brand ms-4"><img src="image/poke_ball.png" alt="logo" width="60px" height="60px"></a>
+                    <h5 class="offcanvas-title" style="color: white;"><b>Pokopedia</b></h5>
+                    <button type="button" class="btn-close bg-light" data-bs-dismiss="offcanvas"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav ms-2 mt-3">
+                        <li class="nav-item mx-2"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item mx-2"><a href="abt_us.html" class="nav-link">About us</a></li>
+                        <li class="nav-item mx-2 dropdown"><a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Merch</a>
+                            <!-- dropdown menu -->
+                            <ul class="dropdown-menu me-4 p-1" style="font-size: 20px; background-color: #7899d2;">
+                                <li><a href="merch_plush.html" class="dropdown-item">Plushie</a></li>
+                                <li><a href="#" class="dropdown-item">Kitchen</a></li>
+                                <li><a href="#" class="dropdown-item">Games</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto me-sm-3">
+                        <button class="btn m-2" style="background-color: rgb(89, 158, 203);" type="button"><li class="nav-item"><a href="#login_id" class="nav-link" data-bs-toggle="modal">Login</a></li></button>
+                        <button class="btn m-2" style="background-color: rgb(89, 158, 203);" type="button"><li class="nav-item"><a href="#register_id" class="nav-link" data-bs-toggle="modal">Register</a></li></button>
+                    </ul>
+                </div>
+            </div>
+            <!-- REGISTER MODAL -->
+                <div class="modal fade register" id="register_id">
+                    <div class="modal-dialog modal-dialog-centered modal-fullscreen-md-down">
+                        <div class="modal-content p-4" style="background-color: rgb(217, 231, 240);">
+
+                            <div class="modal-header">
+                                <h3 class="modal-title ps-3">Sign Up</h3>
+                                <button class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+
+                            <div class="modal-body mx-auto">
+
+                                <!-- Username -->
+                                <div class="input-group mb-3" style="padding-top:20px; height:72.3px; width:448.5px; padding-right: 30px;">
+                                    <span class="input-group-text" style="background-color:#4d75b9;"><i class="bi bi-person-fill" style="width:42.5px; font-size:25px; color: #ffffff;"></i></span>
+                                    <input class="form-control" type="text" name="" placeholder="Username">
+                                </div>
+
+                                <!-- Email + Password -->
+                            <div class="input-group mb-3" style="height:52.3px; width:448.5px; padding-right: 30px;">
+                                    <span class="input-group-text" style="background-color:#4d75b9;"><i class="fa fa-envelope envelope" style="width:42.5px; font-size:25px;"></i></span>
+                                    <input class="form-control" type="text" name="email" id="email" placeholder="Email">
+                                </div>
+                                <div class="input-group mb-3" style="height:52.3px; width:448.5px; padding-right: 30px;">
+                                    <span class="input-group-text" style="background-color:#4d75b9;"><i class="fa fa-lock lock fa-2x" style="width:42.5px;"></i></span>
+                                    <input class="form-control" type="text" name="password" id="password" placeholder="Password">
+                                </div>
+
+                                <!-- DOB -->
+                                <label class="form-label">Date of Birth</label>
+                                <div class="row mb-3" style="margin-right:40px;">
+                                    <div class="col-md-4">
+                                        <select class="form-select" style="width:120%;">
+                                            <option>Day</option>
+                                            <option>1</option>
+                                            <option>2</option>
+                                            <!-- continue if needed -->
+                                        </select>
+                                    </div>
+
+                                    <div class="col-md-4">
+                                        <select class="form-select" style="width:120%;">
+                                            <option>Month</option>
+                                            <option>January</option>
+                                            <option>February</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="col-md-4">
+                                        <select class="form-select" style="width:120%;">
+                                            <option>Year</option>
+                                            <option>2005</option>
+                                            <option>2006</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <!-- Gender -->
+                                <label class="form-label">Gender</label>
+                                <div class="d-flex justify-content-between mb-3 px-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="gender">
+                                        <label class="form-check-label">Male</label>
+                                    </div>
+
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="gender">
+                                        <label class="form-check-label">Female</label>
+                                    </div>
+
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="gender">
+                                        <label class="form-check-label">Other</label>
+                                    </div>
+                                </div>
+                                <!-- Button -->
+                                <div class="d-flex justify-content-center"><button class="btn" style="background-color: #4d75b9; color:white; border-radius:43px; margin-top:18px; width:200px; height:50px;"><p style="font-size:25px;">Register</p></button></div>
+                                <a href="#" class="mx-auto" data-bs-toggle="modal" data-bs-target="#login_id">
+                                <p style="font-size:17px; padding-top:15px; text-align:center;">Already have an account? Login</p>
+                            </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <!-- LOGIN MODAL -->
+                <div class="modal fade" id="login_id">
+                <div class="modal-dialog modal-dialog-centered modal-fullscreen-md-down">
+                    <div class="modal-content" style="background-color: rgb(217, 231, 240);">
+
+                    <div class="modal-header" style="height:80px;">
+                        <h3 class="modal-title ps-3">Sign In</h3>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body mx-auto">
+                        <form>
+                            <div class="input-group mb-3" style="padding-top:20px; height:72.3px; width:448.5px;">
+                                <span class="input-group-text" style="background-color:#4d75b9; margin-left:12.5px;"><i class="fa fa-envelope envelope" style="width:42.5px; font-size:25px;"></i></span>
+                                <input class="form-control" type="text" name="email" id="email" placeholder="Email">
+                            </div>
+                            <div class="input-group mb-3" style="margin-top:22.5px; height:52.3px; width:448.5px;">
+                                <span class="input-group-text" style="background-color:#4d75b9; margin-left:12.5px;"><i class="fa fa-lock lock fa-2x" style="width:42.5px;"></i></span>
+                                <input class="form-control" type="text" name="password" id="password" placeholder="Password">
+                            </div>
+
+                            <div class="d-flex justify-content-center"><button class="btn" style="background-color: #4d75b9; color:white; border-radius:43px; margin-top:18px; width:200px; height:50px;"><p style="font-size:25px;">Login</p></button></div>
+                            <a href="#" class="mx-auto" data-bs-toggle="modal" data-bs-target="#register_id">
+                            <p style="font-size:17px; padding-top:15px; text-align:center;">Don't have an account? Create one.</p>
+                        </a>
+                    </form>
+                    </div>
+
+                </div>
+            </div>
+                </div>
+        </nav>
+
+    <!--  Offcanvas (Mobile) -->
+        <div class="offcanvas offcanvas-start" id="sidebar">
+
+            <div class="offcanvas-header mt-3 ms-4" style="margin-right:50px;">
+                <h2 class="side-bar-header2"><b>Pokémon</b></h2>
+                <button class="btn-close" style="width:7.5px; height:7.5px; margin-right:15px; margin-bottom:10px;" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <ul class="nav flex-column">
+                        <li class="nav-item"><a href="#primarina" class="nav-link active" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:30px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab" data-bs-target="#primarina">Primarina</a></li>
+                        <li class="nav-item"><a href="#bulbasaur" class="nav-link" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab" data-bs-target="#bulbasaur">Bulbasaur</a></li>
+                        <li class="nav-item"><a href="#venusaur" class="nav-link" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab" data-bs-target="#venusaur">Venusaur</a></li>
+                        <li class="nav-item"><a href="#charmander" class="nav-link" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab" data-bs-target="#charmander">Charmander</a></li>
+                        <li class="nav-item"><a href="#charmeleon" class="nav-link" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab" data-bs-target="#charmeleon">Charmeleon</a></li>
+                        <li class="nav-item"><a href="#charizard" class="nav-link" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Charizard</a></li>
+                        <li class="nav-item"><a href="#squirtle" class="nav-link" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Squirtle</a></li>
+                        <li class="nav-item"><a href="#wartortle" class="nav-link" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Wartortle</a></li>
+                        <li class="nav-item"><a href="#blastoise" class="nav-link" style="margin: 25px 25px; margin-right: 26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Blastoise</a></li>
+                        <li class="nav-item"><a href="#caterpie" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Caterpie</a></li>
+                        <li class="nav-item"><a href="#metapod" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Metapod</a></li>
+                        <li class="nav-item"><a href="#butterfree" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Butterfree</a></li>
+                        <li class="nav-item"><a href="#weedle" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Weedle</a></li>
+                        <li class="nav-item"><a href="#kakuna" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Kakuna</a></li>
+                        <li class="nav-item"><a href="#beedrill" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Beedrill</a></li>
+                        <li class="nav-item"><a href="#pig" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Pidgey</a></li>
+                        <li class="nav-item"><a href="#tab17" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Pidgeotto</a></li>
+                        <li class="nav-item"><a href="#rattata" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Rattata</a></li>
+                        <li class="nav-item"><a href="#ekans" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Ekans</a></li>
+                        <li class="nav-item"><a href="#arbok" class="nav-link" style="margin: 25px 25px; margin-right:26.5px; text-align: center; margin-top:5px; padding-bottom: 8px; border: 3.5px solid black; border-radius: 20px; font-size: 23px; color: black; background-color: white;" data-bs-toggle="tab">Arbok</a></li>
+                </ul>
+            </div>
+
+        </div>
+    
+    <!-- Icons -->
+    <div class="container my-5" >
+        <h2><b>About us</b></h2><hr><br>
+        <!-- 3 sections -->
+        <div class="row">
+            <div class="col-lg-4">
+                <!-- Icons and text layout -->
+                 <div class="row  mb-5" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="500">
+                    <div class="col-md-3">
+                        <!-- icon box -->
+                        <div class="purpose mx-md-auto d-flex justify-content-center align-items-center mb-3">
+                        <i class="bi bi-chat-square-heart"></i>
+                        </div>
+                    </div>
+                    <div class="col-md-9">
+                        <h2>Purpose</h2>
+                        <p>This website is created with much love for passionate Pokémon fans. It’s such an honor to help fans navigate their way into the Pokémon world.</p>
+                    </div>
+                 </div>
+            </div>
+            <div class="col-lg-4">
+                <!-- Icons and text layout -->
+                 <div class="row mb-5" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
+                    <div class="col-md-3">
+                        <!-- icon box -->
+                        <div class="aim mx-md-auto d-flex justify-content-center align-items-center mb-3">
+                        <i class="bi bi-clipboard-heart"></i>
+                        </div>
+                    </div>
+                    <div class="col-md-9">
+                        <h2>Aim</h2>
+                        <p>We wish to be a reliable guidance source for both new and old fans so they can learn and explore more about the hidden treasures of the Pokémon world.</p>
+                    </div>
+                 </div>
+            </div>
+            <div class="col-lg-4">
+                <!-- Icons and text layout -->
+                 <div class="row  mb-5" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="1500">
+                    <div class="col-md-3">
+                        <!-- icon box -->
+                        <div class="goal mx-md-auto d-flex justify-content-center align-items-center mb-3">
+                        <i class="bi bi-crosshair"></i>
+                        </div>
+                    </div>
+                    <div class="col-md-9">
+                        <h2>Goal</h2>
+                        <p>Our dream is to expand the Pokémon universe all across the globe so everyone can see what an amazing game it is. We believe a lot of people will find the story astonishing.</p>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="d-flex justify-content-center mb-5" data-aos="fade-up" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
+        <h3>
+            <b>The founding members of this awesome website</b>
+        </h3>
+    </div>
+    <!-- carousel start -->
+    <div class="carousel slide carousel-slide" data-bs-ride="carousel" id="carousel-id" data-aos="fade-up" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
+        <!-- carousel indicators start -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel-id" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carousel-id" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carousel-id" data-bs-slide-to="2"></button>
+        </div>
+        <!-- carousel indicators end-->
+
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="5000">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <img class="img" src="image/ash.jpg" alt="ash">
+                    <div class="card-body">
+                        <br>
+                        <div class="card-title"><b>Myat Noe Thadar @Ashlynn</b></div>
+                        <br>
+                        <div class="card-text">Designer/Fellow Developer</div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <img class="img" src="image/leo.jpg" alt="leo">
+                    <div class="card-body">
+                        <br>
+                        <div class="card-title"><b>Bhone Thet Han @Leo</b></div>
+                        <br>
+                        <div class="card-text">Creative thinker/Fellow Developer</div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <img class="img" src="image/evan.jpg" alt="evan">
+                    <div class="card-body">
+                        <br>
+                        <div class="card-title"><b>Win Min Htun @Evan</b></div>
+                        <br>
+                        <div class="card-text">Designer/Fellow Developer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- carouself prev and next buttons -->
+        <a href="#carousel-id" class="carousel-control-prev" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></a>
+        <a href="#carousel-id" class="carousel-control-next" data-bs-slide="next"><span class="carousel-control-next-icon"></span></a>
+    </div>
+<!-- carousel end -->
+<br><br><br>
+
+
+<!-- Bootstrap JS line -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<!-- AOS JS Link -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<!-- Initiate AOS -->
+<script>AOS.init();</script>
+</body>
+</html>
